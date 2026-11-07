@@ -2,11 +2,16 @@
   "manifest_version": 3,
   "name": "Revelador de Texto Oculto",
   "version": "1.0",
-  "description": "Cambia elementos invisibles (opacidad 0, font 0, blanco) a visibles y rojos.",
+  "description": "Detecta texto oculto y permite analizar restricciones de interacción.",
   "content_scripts": [
     {
       "matches": ["<all_urls>"],
       "js": ["content.js"]
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["copy-guard.js"],
+      "run_at": "document_start"
     }
   ]
 }

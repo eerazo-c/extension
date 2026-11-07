@@ -1,9 +1,9 @@
 // --- CONFIGURACIÓN DE DATOS ---
 const CONFIG = {
   provinciaText: "Barcelona", 
-  nie: "Z3599295F",
-  nombreCompleto: "IRIK ELIZABETH TORRES MARTINEZ",
-  pais: "HONDURAS"
+  nie: "Z4944769G",
+  nombreCompleto: "MARIA DE LOS ANGELES LEVANO RODRIGUEZ",
+  pais: "PERU"
 };
 
 function completarTramite() {
@@ -21,7 +21,7 @@ function completarTramite() {
         setTimeout(() => {
           const btnAceptar = document.getElementById('btnAceptar');
           if (btnAceptar) btnAceptar.click();
-        }, 700);
+        }, 650);
         return;
       }
     }
@@ -39,7 +39,7 @@ function completarTramite() {
     }
     setTimeout(() => {
         document.getElementById('btnAceptar')?.click();
-    }, 700);
+    }, 650);
     return;
   }
 
@@ -67,7 +67,7 @@ function completarTramite() {
     }
     setTimeout(() => {
         document.getElementById('btnEnviar')?.click();
-    }, 700);
+    }, 650);
     return;
   }
 
@@ -99,4 +99,4 @@ function completarTramite() {
 // Intervalo principal
 const interval = setInterval(() => {
     completarTramite();
-}, 1500);
+}, 700);
